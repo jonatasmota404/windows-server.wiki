@@ -8,7 +8,7 @@ Após a instalação do Windows Server 2016 vamos fazer os primeiros ajustes.
 
 ### Server Manager
 Vamos abrir o server manager para realizar todas as configurações e instalações de serviços.
-![image](https://github.com/jonatasmota404/windows-server/assets/37309421/7d644ec1-4f44-43f7-8d06-d13820eec51e)
+![](file:///home/jonatas/Downloads/Grava%C3%A7%C3%A3o%20de%20tela%20de%2010-06-2023%2015%2047%2018.gif)
 
 
 
