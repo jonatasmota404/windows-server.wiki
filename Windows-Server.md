@@ -36,6 +36,11 @@ Passos:
 
 [Gravação de tela de 18-06-2023 09:14:37.webm](https://github.com/jonatasmota404/windows-server/assets/37309421/fd0f4b7d-0d55-4cf7-bd6e-ff40b94126cc)
 
+### Time Zone
+Verifique se seu timezone está no horário de Brasília.
+
+[Gravação de tela de 18-06-2023 10:56:07.webm](https://github.com/jonatasmota404/windows-server/assets/37309421/ce95e2af-44bb-4b0f-8d98-20f19042d82b)
+
 
 ### Acesso remoto
 
