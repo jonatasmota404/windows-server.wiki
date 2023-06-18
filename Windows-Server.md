@@ -52,11 +52,11 @@ Agora vamos configurar para o IP ser estático. Para isso, vamos desabilitar o m
 Digite ipconfig no terminal powershell e verifique as informações lá.
 Para o IP:
 
-- Endereço IP: 10.0.2.15 (Identificador único do dispositivo na rede).
+- Endereço IP: 10.0.0.15 (Identificador único do dispositivo na rede).
 
 - Máscara de sub-rede: 255.0.0.0 (Determina a divisão da rede em sub-redes menores).
 
-- Gateway padrão: 10.0.2.2 (Endereço IP do roteador de entrada/saída da rede local).
+- Gateway padrão: 10.0.0.1 (Endereço IP do roteador de entrada/saída da rede local).
 
 Para o DNS:
 
