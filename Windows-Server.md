@@ -10,7 +10,7 @@ Após a instalação do Windows Server 2016 vamos fazer os primeiros ajustes.
 
 Vamos abrir o server manager para realizar todas as configurações e instalações de serviços.
 
-[Gravação de tela de 18-06-2023 09:04:54.webm](https://github.com/jonatasmota404/windows-server/assets/37309421/ea39d439-6513-4407-910e-4425c70b1518)
+[tela1.webm](https://github.com/jonatasmota404/windows-server/assets/37309421/ea39d439-6513-4407-910e-4425c70b1518)
 
 Esse é o dashboard principal, onde mostra todos os serviços instalados.
 
