@@ -45,6 +45,34 @@ Nesta seção, é possível visualizar todas as atividades do servidor, e atualm
 #### Criando pasta compartilhada.
 
 
+[Gravação de tela de 19-06-2023 19:09:09.webm](https://github.com/jonatasmota404/windows-server/assets/37309421/d69c42bc-f5c9-45dd-bddb-6aeaf06159dc)
+
+Fique atento nesses detalhes:
+
+- Enable Access-based Enumeration: Controla a visibilidade dos arquivos com base nas permissões de acesso dos usuários.
+- Allow caching of share: Armazena em cache os arquivos do compartilhamento nos clientes para melhorar o desempenho.
+- Encrypt Data Access : Aplica criptografia aos dados acessados no compartilhamento para proteger a confidencialidade durante a transmissão.
+
+
+#### Permissões
+
+Vamos eliminar configurações padrão: Desejamos ter controle sobre o acesso, removendo as configurações pré-definidas.
+
+[Gravação de tela de 19-06-2023 19:14:27.webm](https://github.com/jonatasmota404/windows-server/assets/37309421/2128efc7-ed00-4881-8e7b-c16e2b71b3e5)
+
+#### Usuários
+
+Agora vamos adicionar um usuário.
+
+[Gravação de tela de 19-06-2023 19:25:45.webm](https://github.com/jonatasmota404/windows-server/assets/37309421/cd12dcd7-ad7e-4bc6-8556-bd222198344d)
+
+## Finalizando
+
+Podemos adicionar uma quota
+
+[Gravação de tela de 19-06-2023 19:27:29.webm](https://github.com/jonatasmota404/windows-server/assets/37309421/d58080b7-8b20-4559-a045-aa9fdc843612)
+
+
 
 
 
